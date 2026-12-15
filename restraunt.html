@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie - Restaurant Discovery</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">Foodie<span>.</span></div>
+
+            <nav class="navigation">
+                <button onclick="document.getElementById('home').scrollIntoView()">Home</button>
+                <button onclick="document.getElementById('restaurants').scrollIntoView()">Restaurants</button>
+                <button onclick="document.getElementById('offers').scrollIntoView()">Offers</button>
+                <button onclick="document.getElementById('contact').scrollIntoView()">Contact</button>
+            </nav>
+
+            <button class="login-button" onclick="alert('Welcome to Foodie!')">Login</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="banner" id="home">
+            <div class="banner-content">
+                <p class="banner-tag">GOOD FOOD, GREAT MOMENTS</p>
+                <h1>Discover the Best Restaurants Near You</h1>
+                <p class="banner-description">
+                    Explore delicious food, find popular restaurants and enjoy
+                    amazing offers from your favourite places.
+                </p>
+                <button class="explore-button"
+                    onclick="document.getElementById('restaurants').scrollIntoView({behavior:'smooth'})">
+                    Explore Restaurants
+                </button>
+            </div>
+        </section>
+
+        <section class="restaurant-section" id="restaurants">
+            <div class="section-heading">
+                <p class="small-heading">EXPLORE YOUR FAVOURITES</p>
+                <h2>Popular Restaurants Near You</h2>
+                <p>Discover great food and exciting offers around you.</p>
+            </div>
+
+            <div class="restaurant-grid">
+
+                <article class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=800" alt="Delicious burger">
+                        <span class="offer-badge">20% OFF</span>
+                        <span class="featured-label">FEATURED</span>
+                    </div>
+                    <div class="restaurant-info">
+                        <h3>Burger House</h3>
+                        <p class="category">Fast Food · Burgers</p>
+                        <div class="restaurant-details">
+                            <span class="rating">★ 4.8</span>
+                            <span>25-30 min</span>
+                        </div>
+                        <div class="price-row">
+                            <span>Minimum Order</span>
+                            <strong>₹149</strong>
+                        </div>
+                        <button class="order-button" onclick="alert('Burger House selected!')">View Restaurant</button>
+                    </div>
+                </article>
+
+                <article class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=800" alt="Fresh pizza">
+                        <span class="offer-badge">FREE DELIVERY</span>
+                    </div>
+                    <div class="restaurant-info">
+                        <h3>Pizza Paradise</h3>
+                        <p class="category">Italian · Pizza</p>
+                        <div class="restaurant-details">
+                            <span class="rating">★ 4.6</span>
+                            <span>30-35 min</span>
+                        </div>
+                        <div class="price-row">
+                            <span>Minimum Order</span>
+                            <strong>₹199</strong>
+                        </div>
+                        <button class="order-button" onclick="alert('Pizza Paradise selected!')">View Restaurant</button>
+                    </div>
+                </article>
+
+                <article class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=800" alt="Chinese noodles">
+                        <span class="offer-badge">15% OFF</span>
+                    </div>
+                    <div class="restaurant-info">
+                        <h3>Wok Express</h3>
+                        <p class="category">Chinese · Noodles</p>
+                        <div class="restaurant-details">
+                            <span class="rating">★ 4.5</span>
+                            <span>20-25 min</span>
+                        </div>
+                        <div class="price-row">
+                            <span>Minimum Order</span>
+                            <strong>₹129</strong>
+                        </div>
+                        <button class="order-button" onclick="alert('Wok Express selected!')">View Restaurant</button>
+                    </div>
+                </article>
+
+                <article class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800" alt="Indian thali">
+                        <span class="offer-badge">25% OFF</span>
+                    </div>
+                    <div class="restaurant-info">
+                        <h3>Spice Garden</h3>
+                        <p class="category">Indian · North Indian</p>
+                        <div class="restaurant-details">
+                            <span class="rating">★ 4.7</span>
+                            <span>25-40 min</span>
+                        </div>
+                        <div class="price-row">
+                            <span>Minimum Order</span>
+                            <strong>₹179</strong>
+                        </div>
+                        <button class="order-button" onclick="alert('Spice Garden selected!')">View Restaurant</button>
+                    </div>
+                </article>
+
+                <article class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?w=800" alt="Cafe coffee">
+                        <span class="offer-badge">FREE COFFEE</span>
+                    </div>
+                    <div class="restaurant-info">
+                        <h3>Cozy Cafe</h3>
+                        <p class="category">Cafe · Desserts</p>
+                        <div class="restaurant-details">
+                            <span class="rating">★ 4.9</span>
+                            <span>15-20 min</span>
+                        </div>
+                        <div class="price-row">
+                            <span>Minimum Order</span>
+                            <strong>₹99</strong>
+                        </div>
+                        <button class="order-button" onclick="alert('Cozy Cafe selected!')">View Restaurant</button>
+                    </div>
+                </article>
+
+                <article class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800" alt="Fresh baked pizza">
+                        <span class="offer-badge">10% OFF</span>
+                    </div>
+                    <div class="restaurant-info">
+                        <h3>Italian Bites</h3>
+                        <p class="category">Italian · Continental</p>
+                        <div class="restaurant-details">
+                            <span class="rating">★ 4.6</span>
+                            <span>30-40 min</span>
+                        </div>
+                        <div class="price-row">
+                            <span>Minimum Order</span>
+                            <strong>₹249</strong>
+                        </div>
+                        <button class="order-button" onclick="alert('Italian Bites selected!')">View Restaurant</button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="offer-section" id="offers">
+            <div class="offer-content">
+                <p class="offer-tag">LIMITED TIME OFFER</p>
+                <h2>Good Food. Great Deals.</h2>
+                <p>Enjoy exciting discounts and delicious meals from popular restaurants.</p>
+                <button onclick="document.getElementById('restaurants').scrollIntoView({behavior:'smooth'})">
+                    Explore Offers
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contact">
+        <div class="footer-content">
+            <div>
+                <h2>Foodie<span>.</span></h2>
+                <p>Discover delicious food and your favourite restaurants in one place.</p>
+            </div>
+
+            <div>
+                <h3>Contact Us</h3>
+                <p>Email: hello@foodie.com</p>
+                <p>Phone: +91 98765 43210</p>
+            </div>
+        </div>
+
+        <div class="copyright">
+            © 2026 Foodie. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
